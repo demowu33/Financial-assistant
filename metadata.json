@@ -1,0 +1,5 @@
+{
+  "name": "WeFinance Mini",
+  "description": "A WeChat Mini Program style personal finance tracker with Gemini AI insights.",
+  "requestFramePermissions": []
+}
